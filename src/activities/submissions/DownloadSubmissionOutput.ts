@@ -47,7 +47,7 @@ export interface DownloadSubmissionOutputOutputs {
 }
 
 /**
- * @category Data Gateway - Submissions
+ * @category VertiGIS Data Gateway - Submissions
  * @defaultName submissionOutput
  * @description Downloads an output file from a Data Gateway submission by matching the specified output format name.
  * @clientOnly
